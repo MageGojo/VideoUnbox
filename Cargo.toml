@@ -1,0 +1,60 @@
+[package]
+name = "videounbox"
+version = "0.1.0"
+edition = "2021"
+description = "A futuristic GPUI-based video parsing desktop app"
+license = "MIT"
+build = "build.rs"
+exclude = [
+    "target/**",
+    "dist/**",
+    "enterprise_traffic_lab/**",
+    "assets/menubar_check*.png",
+    "assets/menubar_native_check*.png",
+    ".DS_Store",
+]
+
+[dependencies]
+gpui = { git = "https://github.com/zed-industries/zed" }
+gpui_platform = { git = "https://github.com/zed-industries/zed", features = ["font-kit"] }
+gpui-component = { git = "https://github.com/longbridge/gpui-component" }
+gpui-component-assets = { git = "https://github.com/longbridge/gpui-component" }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+regex = "1"
+url = "2"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+anyhow = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+tiny_http = "0.12"
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+hudsucker = "0.24"
+rcgen = "0.14"
+http-body-util = "0.1"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+cocoa = "0.25"
+objc = "0.2"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+winreg = "0.55"
+
+[build-dependencies]
+ico = "0.4"
+image = { version = "0.25", default-features = false, features = ["png"] }
+winresource = "0.1"
+
+[profile.dev]
+debug = 1
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+debug = 0
+incremental = false

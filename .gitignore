@@ -1,0 +1,29 @@
+.DS_Store
+target/
+dist/
+.git/
+*.log
+*.tmp
+*.swp
+*.swo
+*.pyc
+__pycache__/
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.iml
+
+# Runtime data
+vendor/
+*.part
+*.sqlite-shm
+*.sqlite-wal
