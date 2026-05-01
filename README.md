@@ -132,6 +132,16 @@ cargo run
 - Toast / Sheet / Dialog 的进一步交互细化
 - GitHub Actions 自动构建 Windows ZIP / macOS DMG
 
+## 鸣谢与说明
+
+- 本项目为独立实现与整理。
+- 在功能链路与工程拆分思路上，参考并感谢开源项目：
+  - [ltaoo/wx_channels_download](https://github.com/ltaoo/wx_channels_download)
+- 在开发过程中的代码整理、文档补充、打包与发布流程推进中，感谢 Codex 提供的辅助。
+- 项目当前公开署名：**山海云端**
+
+如有署名、引用或版权相关问题，欢迎通过 GitHub Issue 联系，我会及时处理。
+
 ## License
 
 MIT

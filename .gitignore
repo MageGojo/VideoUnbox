@@ -27,3 +27,6 @@ vendor/
 *.part
 *.sqlite-shm
 *.sqlite-wal
+
+# Local writing drafts
+BILIBILI_ARTICLE.md
